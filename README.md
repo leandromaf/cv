@@ -9,11 +9,11 @@
 
 ## <center> About me </center>
 
-Expert in Artificial Intelligence, Data Science, Machine Learning, Causality, and Software Design & Engineering. Analytic thinking, project planning, and problem-solving skills, as well as theoretical knowledge, and about 15 years of experience in Research & Development and applied projects. 
+Expert in Data Science, Machine Learning, Causality, Artificial Intelligence, and Software Design & Engineering. Analytic thinking, project planning, and problem-solving skills, as well as theoretical knowledge, and 15 years of experience in Research & Development and applied projects. 
 
-Recently specializing in Causality, Deep Learning, and Large Models (Language, Vision, or Multimodal) with great interest in applications in Medicine and Biosciences. 
+Recently specializing in Causality, Deep Learning, and Agentic Systems with great interest in applications in Healthtech, Medicine and Biosciences. 
 
-Keeping a lean mindset and combining Agile project management and innovation management abilities with my expertise areas, to deliver incremental value minimizing the risk of failure.
+Keeping a lean mindset and combining Agile project management and innovation management abilities with my expertise areas, to deliver incremental value minimizing risks and wrongly invested time.
 
 
 ## <center> Academics </center>
@@ -45,13 +45,14 @@ Universidad Tecnológica Nacional, Facultad Regional Mendoza - December 19th 201
 #### Data Scientist and Artificial Intelligence Engineer for [Blend 360](https://[agileengine.com/](https://www.blend360.com/)) (November 2025 - Now)
 
 * Agentic systems design and implementation for the Supply Chain Operations of the Retail business of a big Pharmaceutical company.
-* Implementing data pipelines, Streamlit applications, Agentic Services, and Causal Inference models to assist Supply Chain Operations and help them improve and optimize they day to day work. 
+* Implementing data pipelines, Streamlit applications, Agentic Services, Conversational Agents and Causal Inference models to assist Supply Chain Operations and help them improve and optimize they day to day work. 
 
-#### Lead Data Scientist and Artificial Intelligence Engineer for [AgileEngine](https://agileengine.com/) (January 2022 - October 2025)
+#### Data Scientist and Artificial Intelligence Engineer for [AgileEngine](https://agileengine.com/) (January 2022 - October 2025)
 
 * Technical Interviewing
 * Engineers mentoring in Data Science, Machine Learning, and Data Processing
 * Collaborate in the design and implementation of AI and Data Science powered POCs and MVPs under reduced time constraints
+* Clients consulting by interviewing, requirements gathering, assesment and estimation, technical and product guidance and design
 * Implementation of Asynchronous Data Processing pipelines as part of an Amplify Web APP with Python. Deployed as AWS Lambdas activated and orchestrated through SNS and SQS messaging, and reading data from and writing to PostgreSQL Databases. 
 * Contributing to the CTV product vertical of a first-class digital advertising company by collaboration with Product Managers, Cloud, and MLOps Engineers in the planning, architecture design, implementation, and evaluation of both Proof of Concepts as well as Production Intelligent solutions for Video and Image analysis using Large Language and Vision models and classical Computer Vision and Machine Learning techniques
   * Design and Development of a service to Categorize Web Ads following the IAB Ad Product Taxonomy using Large Multimodal Models and Embeddings that achieved a Recall@top-5 ~70% and Accuracy@top-5 ~85% 
@@ -130,6 +131,7 @@ Artificial Intelligence Adviser in R&D to find non-animal replacements for anima
 * Proteins Database ([UNIProt](https://www.uniprot.org/)) processing and analysis. 
 * Machine Learning Model Development and evaluation for similarity based protein matching and protein function production (e.g.: Solubility)
 * Collaborate to develop PoC, business plans, and product ideation
+* Consultancy on Machine Learning and Data Science
 
 #### [Dymaxion Labs](https://dymaxionlabs.com/) (December 2018 - July 2020)
 
@@ -144,6 +146,8 @@ Team coordination and technical consultancy in image analysis and knowledge extr
 #### [Family Guard](https://familyguard.net/) (December 2016 - December 2019)
  
 Design and implementation of Back-end processes and pipelines that use Machine learning Predictors for GPS data analysis to detect anomalies in daily routines and potential danger. 
+* Machine learning consultancy and subject matter expert
+* Model Deployment as flask microservices 
 
 
 #### [Other projects]() (April - December 2018)
@@ -173,7 +177,8 @@ Universidad Tecnológica Nacional (Facultad Regional Mendoza) - Information Syst
 
 ## <center>  Technologies </center>
 
-* Python (`pandas`, `seaborn`, `numpy`, `scikit-learn`, `pytorch`, `torchvision`, `keras`, `flask`, `django` )
+* Python (`pandas`, `seaborn`, `numpy`, `scikit-learn`, `dowhy`, `econml`, `pytorch`, `torchvision`, `keras`, `flask`, `django`, `pydantic`, `flask`)
+* Langchain, Langraph, ADK
 * AWS Sagemaker, S3 and EC2
 * SQL
 * R
