@@ -42,10 +42,10 @@ Universidad Tecnológica Nacional, Facultad Regional Mendoza - December 19th 201
 
 ### [Data Science & Artificial Intelligence consultant]()
 
-#### Data Scientist and Artificial Intelligence Engineer for [Blend 360](https://[agileengine.com/](https://www.blend360.com/)) (November 2025 - Now)
+#### Data Scientist and Artificial Intelligence Forward Deployed Engineer for [Blend 360](https://[agileengine.com/](https://www.blend360.com/)) (November 2025 - Now)
 
 * Agentic systems design and implementation for the Supply Chain Operations of the Retail business of a big Pharmaceutical company.
-* Implementing data pipelines, Streamlit applications, Agentic Services, Conversational Agents and Causal Inference models to assist Supply Chain Operations and help them improve and optimize they day to day work. 
+* Implementing data pipelines, Streamlit and Backend + Web Front-end applications, Agentic Services, Conversational Agents and Causal Inference models to assist Supply Chain Operations and help them improve and optimize they day to day work.
 
 #### Data Scientist and Artificial Intelligence Engineer for [AgileEngine](https://agileengine.com/) (January 2022 - October 2025)
 
@@ -54,35 +54,27 @@ Universidad Tecnológica Nacional, Facultad Regional Mendoza - December 19th 201
 * Collaborate in the design and implementation of AI and Data Science powered POCs and MVPs under reduced time constraints
 * Clients consulting by interviewing, requirements gathering, assesment and estimation, technical and product guidance and design
 * Implementation of Asynchronous Data Processing pipelines as part of an Amplify Web APP with Python. Deployed as AWS Lambdas activated and orchestrated through SNS and SQS messaging, and reading data from and writing to PostgreSQL Databases. 
-* Contributing to the CTV product vertical of a first-class digital advertising company by collaboration with Product Managers, Cloud, and MLOps Engineers in the planning, architecture design, implementation, and evaluation of both Proof of Concepts as well as Production Intelligent solutions for Video and Image analysis using Large Language and Vision models and classical Computer Vision and Machine Learning techniques
-  * Design and Development of a service to Categorize Web Ads following the IAB Ad Product Taxonomy using Large Multimodal Models and Embeddings that achieved a Recall@top-5 ~70% and Accuracy@top-5 ~85% 
-    * Lead communications with the Product Manager to define and handle requisites and expectations
-    * Lead Design and implemented main parts of the system
-    * Experimentation with different embedding models like [AWS Titan Multimodal Embeddings model](https://docs.aws.amazon.com/bedrock/latest/userguide/titan-multiemb-models.html)
+* Contributing to the CTV product vertical of a first-class digital advertising company by collaboration with Product Managers, Cloud, and MLOps Engineers in the requirements gathering,  planning, architecture design, implementation, and evaluation of both Proof of Concepts as well as Production Intelligent solutions for Video and Image analysis using Large Language and Vision models and classical Computer Vision and Machine Learning techniques
+  * Design and Development of a service to Categorize Web Ads following the IAB Ad Product Taxonomy using Large Multimodal Models and Embeddings that achieved a Recall@top-5 ~70% and Accuracy@top-5 ~85%.
+    * Experimentation with different embedding models like [AWS Titan Multimodal Embeddings model](https://docs.aws.amazon.com/bedrock/latest/userguide/titan-multiemb-models.html).
     * Collaboration with Backend engineers to use this endpoint in the product and evaluate the predictions in production
   * Design, Development, and Deployment of a Single Shot multibox Detector Deep Learning model using AWS Sagemaker technologies that achieved ~85.38% Recall, ~60% Precision at bounding-box level, and with 50% of its predictions obtaining IoU higher than 65%
-    * Lead and design the data labeling process through AWS Sagemaker Ground Truth 
-    * Lead Model training and optimization on Sagemaker Notebooks and Training jobs
+    * Lead and design the data labeling process through AWS Sagemaker Ground Truth, Model training and optimization on Sagemaker Notebooks and Training jobs
     * Deployment as serverless endpoint on AWS Sagemaker infrastructure that worked without failures for at least 3 years. 
     * Collaboration with Backend engineers to use this endpoint in the product
-  * Collaboration in the implementation of a dataset manager and evaluation system to quickly experiment and iterate different services based on MySQL databases, and Python scripts activated through Github actions and services implemented as lambda and step functions in AWS architecture 
-  * Agile and fast state-of-the-art research, prototyping, and implementation of Proof of Concept pipelines for various potential CTV Content analysis types like:
+  * Agile state-of-the-art research, prototyping, and implementation of Proof of Concept pipelines for various potential CTV Content analysis types like:
     * Emotion recognition from speech (using a HuggingFace implementation of a model pre-trained on the GoEmotions dataset)
     * Audio tagging (using a model pre-trained on the AudioSet Ontology)
     * Characters analysis (using the DeepFace Python library)
   * Design and Development of a Computer Vision system to cluster images and shots as being part of the same scene 
     * Problem and dataset definition, metrics proposal, state-of-the-art review, and solution proposal 
     * Lead and design the data labeling process through AWS Sagemaker Ground Truth 
-    * State-of-the art Vision Transformers (ViT) models experimentation and customization
-      * [VTCC](https://github.com/jackkoling/vtcc)
-      * [SwinViT](https://huggingface.co/docs/transformers/model_doc/swin)  
+    * State-of-the art Vision Transformers (ViT) models experimentation and customization ([VTCC](https://github.com/jackkoling/vtcc) and [SwinViT](https://huggingface.co/docs/transformers/model_doc/swin) )  
     * Implementation of a pipeline for model evaluation and version comparison
   * Design and Development of a Computer Vision system Proof of Concept to re-identify all instances of a query object in a video
     * Problem and dataset definition, metrics proposal, state-of-the-art review, and solution proposal
     * Benchamark evaluation dataset building from multiple sources
-    * State-of-the-art models experimentation and customization
-        * [PersonalizeSAM](https://github.com/ZrrSkywalker/Personalize-SAM)
-        * [DINOV2](https://github.com/facebookresearch/dinov2)    
+    * State-of-the-art models experimentation and customization ([PersonalizeSAM](https://github.com/ZrrSkywalker/Personalize-SAM), [DINOV2](https://github.com/facebookresearch/dinov2) )    
  
 
 ### [Eventbrite](https://www.eventbrite.com/)
